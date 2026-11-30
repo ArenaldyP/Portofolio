@@ -231,6 +231,17 @@ let showAllCertificates = false;
 const certificatesData = [
     {
         id: 101,
+        category: "security",
+        title: "Cybersecurity Defense Analyst",
+        issuer: "CISCO",
+        date: "2026",
+        credentialId: "CISCO-CDA-2026",
+        credentialUrl: "https://www.credly.com/badges/c1143048-cf3e-4cca-8179-63b60d2d59c1/public_url",
+        image: "https://raw.githubusercontent.com/ArenaldyP/Portofolio/refs/heads/main/Dokumen/Sertifikat/Cybersecurity%20Defense%20Analyst.png",
+        skills: ["Splunk", "SOC", "Monitoring", "Threat Detection & Hunting", "Cybersecurity Analyst"]
+    },
+    {
+        id: 102,
         category: "data",
         title: "Data Analysis With Python",
         issuer: "freeCodeCamp",
@@ -241,7 +252,7 @@ const certificatesData = [
         skills: ["Python", "pandas", "NumPy", "Data Analysis"]
     },
     {
-        id: 102,
+        id: 103,
         category: "security",
         title: "Industrial Cybersecurity",
         issuer: "CISCO Networking Academy",
@@ -252,7 +263,7 @@ const certificatesData = [
         skills: ["Risk Assessment", "CyberAttack Analysis", "OT Security", "Zero Trust"]
     },
     {
-        id: 103,
+        id: 104,
         category: "security",
         title: "Certified Cybersecurity Educator Professional (CCEP)",
         issuer: "Red Team Leaders",
@@ -263,7 +274,7 @@ const certificatesData = [
         skills: ["Cybersecurity", "Security Awareness", "Red Teaming Concepts"]
     },
     {
-        id: 104,
+        id: 105,
         category: "security",
         title: "API Penetration Testing",
         issuer: "APIsec University",
@@ -274,7 +285,7 @@ const certificatesData = [
         skills: ["API Penetration Testing", "API Security", "Application Security", "Bug Bounty Hunting", "Hacking"]
     },
     {
-        id: 105,
+        id: 106,
         category: "security",
         title: "Ethical Hacking",
         issuer: "Udemy",
@@ -285,7 +296,7 @@ const certificatesData = [
         skills: ["Hacking", "Penetration Testing"]
     },
     {
-        id: 106,
+        id: 107,
         category: "security",
         title: "Cisco Ethical Hacker",
         issuer: "CISCO",
@@ -296,7 +307,7 @@ const certificatesData = [
         skills: ["Ethical Hacker", "Exploiting Applications", "Exploiting Networks", "IoT Security", "Penetration Testing", "Pentesting Tools", "Reporting", "Social Engineering", "Vulnerability Assessment"]
     },
     {
-        id: 107,
+        id: 108,
         category: "security",
         title: "Junior Cybersecurity Analyst",
         issuer: "CISCO",
@@ -307,7 +318,7 @@ const certificatesData = [
         skills: ["System and Network Defense", "Linux", "Windows Security", "Application Security", "Cloud Security", "Network Infrastructure Security"]
     },
     {
-        id: 108,
+        id: 109,
         category: "security",
         title: "Cyber Threat Management",
         issuer: "CISCO",
@@ -318,7 +329,7 @@ const certificatesData = [
         skills: ["Disaster Recovery", "Incident Response", "Risk Assessments", "Threat Intelligence Services", "CVSS"]
     },
     {
-        id: 109,
+        id: 110,
         category: "security",
         title: "Network Defense",
         issuer: "CISCO",
@@ -329,7 +340,7 @@ const certificatesData = [
         skills: ["Network Hardening", "Defense-in-Depth", "System and Network Defense", "Access Controls"]
     },
     {
-        id: 110,
+        id: 111,
         category: "data",
         title: "Python Pro Bootcamp 2022",
         issuer: "Udemy",
@@ -340,7 +351,7 @@ const certificatesData = [
         skills: ["Python"]
     },
     {
-        id: 111,
+        id: 112,
         category: "security",
         title: "ISO/IEC 27001:2022",
         issuer: "Udemy",
